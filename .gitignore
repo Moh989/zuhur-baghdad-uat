@@ -1,0 +1,15 @@
+/config/*.local.php
+/integrations/attendance_bridge/config.php
+/integrations/attendance_bridge/config.multi.json
+/storage/*/*
+!/storage/*/.htaccess
+!/storage/logs/.gitignore
+/uploads/*
+!/uploads/.htaccess
+!/uploads/system/
+/uploads/system/*
+!/uploads/system/.htaccess
+.DS_Store
+.env
+.env.*
+*.log

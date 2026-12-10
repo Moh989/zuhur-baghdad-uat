@@ -1,0 +1,20 @@
+{
+  "api_url": "https://example.com/system/api/v1/attendance/events.php",
+  "timeout_seconds": 45,
+  "sources": [
+    {
+      "name": "جهاز السواق - المبنى الأول",
+      "device_code": "BLD1-DRIVERS",
+      "token": "DEVICE_TOKEN_1",
+      "outbox_directory": "outbox/BLD1-DRIVERS",
+      "archive_directory": "archive/BLD1-DRIVERS"
+    },
+    {
+      "name": "جهاز الموظفين - المبنى الأول",
+      "device_code": "BLD1-STAFF",
+      "token": "DEVICE_TOKEN_2",
+      "outbox_directory": "outbox/BLD1-STAFF",
+      "archive_directory": "archive/BLD1-STAFF"
+    }
+  ]
+}
